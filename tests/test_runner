@@ -1,0 +1,4 @@
+#! /bin/bash
+# This is a basic test runner script to execute all unit and integration tests
+
+make && ./src/test_unit && ./src/test_integration
